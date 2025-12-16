@@ -1,0 +1,8 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #0a0e27;
+  position: relative;
+  overflow-x: hidden;
+}

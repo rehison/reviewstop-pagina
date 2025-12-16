@@ -1,0 +1,249 @@
+.payment-redirect-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 2rem;
+  backdrop-filter: blur(5px);
+}
+
+.payment-redirect-modal {
+  background: #1a1f3a;
+  border-radius: 20px;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.6);
+  max-width: 450px;
+  width: 100%;
+  padding: 2rem;
+  animation: slideUp 0.4s ease;
+  position: relative;
+  border: 2px solid rgba(212, 175, 55, 0.3);
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.redirect-close {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #a08860;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.redirect-close:hover {
+  color: #d4af37;
+  transform: scale(1.1);
+}
+
+.redirect-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.redirect-header h2 {
+  margin: 0.8rem 0 0 0;
+  color: #d4af37;
+  font-size: 1.5rem;
+}
+
+.redirect-content {
+  margin-bottom: 1.5rem;
+}
+
+.redirect-message {
+  background: rgba(212, 175, 55, 0.1);
+  border-left: 4px solid #d4af37;
+  padding: 0.8rem;
+  border-radius: 6px;
+  color: #a08860;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  margin-bottom: 1rem;
+}
+
+.client-form {
+  background: rgba(212, 175, 55, 0.08);
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  margin-bottom: 0.8rem;
+}
+
+.form-group:last-child {
+  margin-bottom: 0;
+}
+
+.form-group label {
+  display: block;
+  color: #d4af37;
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 0.3rem;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.6rem;
+  background: rgba(10, 14, 39, 0.6);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 6px;
+  color: #d4af37;
+  font-family: inherit;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+}
+
+.form-input::placeholder {
+  color: rgba(160, 136, 96, 0.5);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #d4af37;
+  background: rgba(10, 14, 39, 0.8);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+}
+
+.form-error {
+  background: rgba(245, 101, 101, 0.1);
+  border-left: 3px solid #f56565;
+  padding: 0.6rem;
+  border-radius: 4px;
+  color: #f56565;
+  font-size: 0.8rem;
+  margin-top: 0.8rem;
+}
+
+.order-summary {
+  background: rgba(212, 175, 55, 0.08);
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.order-items {
+  margin-bottom: 0.8rem;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4rem 0;
+  color: #a08860;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+  font-size: 0.85rem;
+}
+
+.order-item:last-child {
+  border-bottom: none;
+}
+
+.order-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.8rem;
+  border-top: 2px solid rgba(212, 175, 55, 0.3);
+  color: #d4af37;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.redirect-actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.btn-cancel,
+.btn-whatsapp {
+  flex: 1;
+  padding: 0.85rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.btn-cancel {
+  background: rgba(212, 175, 55, 0.2);
+  color: #d4af37;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.btn-cancel:hover {
+  background: rgba(212, 175, 55, 0.3);
+  transform: translateY(-2px);
+}
+
+.btn-whatsapp {
+  background: linear-gradient(135deg, #25D366, #20BA58);
+  color: white;
+  box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.6);
+}
+
+.contact-info {
+  background: rgba(212, 175, 55, 0.05);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  padding: 0.8rem;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.contact-info p {
+  margin: 0.2rem 0;
+  color: #a08860;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 600px) {
+  .payment-redirect-modal {
+    max-width: 90%;
+    padding: 1.5rem;
+  }
+
+  .redirect-actions {
+    flex-direction: column;
+  }
+
+  .btn-cancel,
+  .btn-whatsapp {
+    width: 100%;
+  }
+}
